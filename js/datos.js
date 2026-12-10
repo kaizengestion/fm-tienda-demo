@@ -42,7 +42,6 @@
     guardarPedidos(p) { guardar(CLAVES.pedidos, p); },
     reiniciar() { Object.values(CLAVES).forEach(k => localStorage.removeItem(k)); },
     plata(n) { return "$" + Number(n || 0).toLocaleString("es-AR", { minimumFractionDigits: 2, maximumFractionDigits: 2 }); },
-    cuotas(n) { return "3 cuotas sin interés de " + this.plata(n / 3); },
     CATEGORIAS: { tecnologia: "Tecnología", perfumes: "Perfumes" }
   };
 })();

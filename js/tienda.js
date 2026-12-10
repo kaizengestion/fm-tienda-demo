@@ -79,7 +79,6 @@
     $("#mp-nombre").textContent = p.nombre;
     $("#mp-precio").textContent = FM.plata(p.precio);
     $("#mp-antes").textContent = p.antes ? FM.plata(p.antes) : "";
-    $("#mp-cuotas").textContent = FM.cuotas(p.precio);
     $("#mp-desc").textContent = p.desc;
     $("#mp-stock").textContent = p.stock > 0 ? (p.stock <= 5 ? `¡Quedan ${p.stock}!` : "En stock") : "Sin stock";
     $("#mp-cant").value = 1; $("#mp-cant").max = p.stock;
