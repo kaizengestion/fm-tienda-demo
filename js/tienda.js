@@ -139,7 +139,6 @@
   $$('input[name="entrega"]').forEach(r => r.addEventListener("change", () => { $("#ck-dir").hidden = r.value === "retiro" && r.checked; }));
   $("#btn-buscar").onclick = () => { const b = $("#buscador"); b.hidden = !b.hidden; if (!b.hidden) $("#buscar").focus(); };
   $("#buscar").addEventListener("input", e => { texto = e.target.value; pintar(); if (texto) $("#productos").scrollIntoView({ behavior: "smooth" }); });
-  $("#form-contacto").addEventListener("submit", e => { e.preventDefault(); e.target.reset(); $("#contacto-ok").hidden = false; });
   document.addEventListener("keydown", e => { if (e.key === "Escape" && !$("#carrito").hidden) cerrarCarrito(); });
 
   const btnMenu = $(".menu__abrir");

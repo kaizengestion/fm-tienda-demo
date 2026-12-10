@@ -116,6 +116,17 @@ input, textarea { font: inherit; font-weight: 400; padding: 11px 12px; border: 1
 input:focus, textarea:focus { outline: none; border-color: var(--negro); }
 .ok { grid-column: 1 / -1; color: #1d6b32; font-weight: 600; }
 
+/* WhatsApp */
+.wsp-caja { background: #fff; border: 1px solid var(--linea); padding: 28px 30px; display: grid; gap: 6px; justify-items: start; }
+.wsp-caja__tit { font-size: 13px; letter-spacing: .1em; text-transform: uppercase; color: var(--gris); font-weight: 600; }
+.wsp-caja__num { font-size: 26px; font-weight: 700; line-height: 1.2; margin-bottom: 12px; letter-spacing: .01em; }
+.btn--wsp { background: #25d366; border-color: #25d366; color: #fff; }
+.btn--wsp:hover { background: #1ebe5b; border-color: #1ebe5b; }
+.btn--wsp svg, .wsp-flotante svg { width: 22px; height: 22px; fill: currentColor; }
+.wsp-flotante { position: fixed; right: 20px; bottom: 20px; z-index: 35; width: 58px; height: 58px; border-radius: 50%; background: #25d366; color: #fff; display: grid; place-items: center; box-shadow: 0 6px 18px rgba(0,0,0,.28); transition: transform .15s; }
+.wsp-flotante:hover { transform: scale(1.07); }
+.wsp-flotante svg { width: 32px; height: 32px; }
+
 /* pie */
 .pie { background: var(--negro); color: #cfcfcf; padding-top: 56px; }
 .pie__in { display: grid; grid-template-columns: 2fr 1fr; gap: 32px; padding-bottom: 40px; }
