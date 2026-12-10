@@ -66,7 +66,7 @@ ul { list-style: none; }
 
 /* ventajas */
 .ventajas { border-bottom: 1px solid var(--linea); }
-.ventajas__in { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; padding-top: 22px; padding-bottom: 22px; text-align: center; }
+.ventajas__in { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; padding-top: 22px; padding-bottom: 22px; text-align: center; }
 .ventajas strong { display: block; font-size: 14px; letter-spacing: .04em; text-transform: uppercase; }
 .ventajas span { font-size: 14px; color: var(--gris); }
 

@@ -4,7 +4,6 @@
   const $$ = s => Array.from(document.querySelectorAll(s));
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const ESTADOS = { nuevo: "Nuevo", preparando: "Preparando", enviado: "Enviado", entregado: "Entregado" };
-  const PAGOS = { mercadopago: "Mercado Pago", transferencia: "Transferencia" };
 
   let productos = FM.productos();
   let pedidos = FM.pedidos();
@@ -46,7 +45,7 @@
           <div class="pedido__cab"><span class="pedido__nro">Pedido #${p.nro}</span><span class="chip chip--${p.estado}">${ESTADOS[p.estado]}</span><span class="pedido__fecha">${fecha(p.fecha)}</span></div>
           <p class="pedido__cliente"><strong>${esc(p.cliente.nombre)}</strong> · ${esc(p.cliente.email)} · ${esc(p.cliente.tel)}</p>
           <p class="pedido__items">${p.items.map(i => `${i.cant} × ${esc(i.nombre)}`).join(" · ")}</p>
-          <p class="pedido__items">${p.entrega === "envio" ? "Envío a: " + esc(p.direccion) : "Retira en Rosario"} · Pago: ${PAGOS[p.pago] || esc(p.pago)}</p>
+          <p class="pedido__items">${p.entrega === "envio" ? "Envío a: " + esc(p.direccion) : "Retira en Rosario"}</p>
         </div>
         <div class="pedido__der">
           <span class="pedido__total">${FM.plata(p.total)}</span>

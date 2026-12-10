@@ -28,8 +28,8 @@
   function guardar(clave, valor) { localStorage.setItem(clave, JSON.stringify(valor)); }
 
   const pedidosEjemplo = [
-    { nro: 1001, fecha: Date.now() - 1000 * 60 * 60 * 26, cliente: { nombre: "Lucía Fernández", email: "lucia@ejemplo.com", tel: "341 555-0101" }, entrega: "envio", direccion: "Bv. Oroño 1234, Rosario", pago: "mercadopago", items: [{ id: "p11", nombre: "Perfume Rose Velours 80 ml", precio: 69900, cant: 1 }], total: 69900, estado: "enviado" },
-    { nro: 1002, fecha: Date.now() - 1000 * 60 * 60 * 3, cliente: { nombre: "Martín Gómez", email: "martin@ejemplo.com", tel: "341 555-0102" }, entrega: "retiro", direccion: "", pago: "transferencia", items: [{ id: "p01", nombre: "Auriculares inalámbricos Over-Ear", precio: 58900, cant: 1 }, { id: "p06", nombre: "Mouse inalámbrico ergonómico", precio: 21900, cant: 2 }], total: 102700, estado: "nuevo" }
+    { nro: 1001, fecha: Date.now() - 1000 * 60 * 60 * 26, cliente: { nombre: "Lucía Fernández", email: "lucia@ejemplo.com", tel: "341 555-0101" }, entrega: "envio", direccion: "Bv. Oroño 1234, Rosario", items: [{ id: "p11", nombre: "Perfume Rose Velours 80 ml", precio: 69900, cant: 1 }], total: 69900, estado: "enviado" },
+    { nro: 1002, fecha: Date.now() - 1000 * 60 * 60 * 3, cliente: { nombre: "Martín Gómez", email: "martin@ejemplo.com", tel: "341 555-0102" }, entrega: "retiro", direccion: "", items: [{ id: "p01", nombre: "Auriculares inalámbricos Over-Ear", precio: 58900, cant: 1 }, { id: "p06", nombre: "Mouse inalámbrico ergonómico", precio: 21900, cant: 2 }], total: 102700, estado: "nuevo" }
   ];
 
   window.FM = {

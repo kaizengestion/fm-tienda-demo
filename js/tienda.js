@@ -100,7 +100,7 @@
     const pedidos = FM.pedidos();
     const nro = pedidos.reduce((a, p) => Math.max(a, p.nro), 1000) + 1;
     pedidos.push({ nro, fecha: Date.now(), cliente: { nombre: f.get("nombre"), email: f.get("email"), tel: f.get("tel") },
-      entrega: f.get("entrega"), direccion: f.get("direccion") || "", pago: f.get("pago"), items: carrito.slice(), total: total(), estado: "nuevo" });
+      entrega: f.get("entrega"), direccion: f.get("direccion") || "", items: carrito.slice(), total: total(), estado: "nuevo" });
     FM.guardarPedidos(pedidos);
     // descontar stock
     carrito.forEach(i => { const p = productos.find(x => x.id === i.id); if (p) p.stock = Math.max(0, p.stock - i.cant); });
