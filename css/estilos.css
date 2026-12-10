@@ -127,11 +127,10 @@ input:focus, textarea:focus { outline: none; border-color: var(--negro); }
 .pie a:hover { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
 
 /* crédito Kaizen (va en todas nuestras páginas) */
-.kaizen { background: #fff; color: #333; border-top: 1px solid var(--linea); padding: 16px var(--gut); display: flex; justify-content: center; }
-.kaizen__link { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; font-size: 14px; }
-.kaizen__link img { width: 64px; height: auto; }
-.kaizen__link strong { color: var(--rojo-kaizen); }
-.kaizen__link:hover span { text-decoration: underline; text-underline-offset: 3px; }
+.kaizen { background: #fff; color: #333; border-top: 1px solid var(--linea); padding: 14px var(--gut); display: flex; justify-content: center; align-items: center; gap: 12px; font-size: 14px; }
+.kaizen__link { display: inline-flex; border-radius: 4px; transition: transform .15s, opacity .15s; }
+.kaizen__link img { width: 72px; height: auto; }
+.kaizen__link:hover { transform: scale(1.06); opacity: .85; }
 
 /* modal */
 .modal { border: 0; padding: 0; width: min(980px, calc(100% - 24px)); max-height: calc(100dvh - 24px); margin: auto; background: #fff; color: var(--tinta); }
