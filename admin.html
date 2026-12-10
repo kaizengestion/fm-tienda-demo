@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Panel de la tienda · FM (demo)</title>
+<link rel="icon" href="assets/fm-frasco.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<link rel="stylesheet" href="css/admin.css">
+</head>
+<body class="admin">
+<header class="barra">
+  <div class="wrap barra__in">
+    <a class="logo" href="index.html" aria-label="Ir a la tienda"><img src="assets/fm-wordmark.jpg" alt="FM.perfumes" width="875" height="231"></a>
+    <span class="admin__tit">Panel de la tienda</span>
+    <a class="admin__ver" href="index.html">Ver la tienda →</a>
+  </div>
+</header>
+
+<main class="wrap admin__main">
+  <section class="ingreso" id="ingreso">
+    <h1>Entrar al panel</h1>
+    <p>Es una demo: la clave es <strong>1234</strong>.</p>
+    <form id="form-ingreso">
+      <label>Clave<input id="clave" type="password" inputmode="numeric" autocomplete="off" required></label>
+      <button class="btn" type="submit">Entrar</button>
+      <p class="error" id="error-clave" hidden>Clave incorrecta.</p>
+    </form>
+  </section>
+
+  <section id="panel" hidden>
+    <p class="demo-aviso">Demo: los pedidos y productos se guardan en este navegador. En la tienda real los ve Franco desde cualquier compu o celular. <button class="link" id="reiniciar">Volver a los datos de ejemplo</button></p>
+
+    <div class="resumen" id="resumen"></div>
+
+    <div class="pestanas" role="tablist">
+      <button class="pestana activa" data-tab="pedidos" role="tab" aria-selected="true">Pedidos</button>
+      <button class="pestana" data-tab="productos" role="tab" aria-selected="false">Productos</button>
+    </div>
+
+    <div id="tab-pedidos">
+      <div class="filtros filtros--admin">
+        <button class="filtro activo" data-estado="todos">Todos</button>
+        <button class="filtro" data-estado="nuevo">Nuevos</button>
+        <button class="filtro" data-estado="preparando">Preparando</button>
+        <button class="filtro" data-estado="enviado">Enviados</button>
+        <button class="filtro" data-estado="entregado">Entregados</button>
+      </div>
+      <div id="lista-pedidos" class="pedidos"></div>
+    </div>
+
+    <div id="tab-productos" hidden>
+      <div class="barra-prod">
+        <input type="search" id="buscar-prod" placeholder="Buscar producto…" aria-label="Buscar producto">
+        <button class="btn" id="nuevo-prod">+ Cargar producto</button>
+      </div>
+      <div class="tabla-cont">
+        <table class="tabla">
+          <thead><tr><th></th><th>Producto</th><th>Categoría</th><th>Precio</th><th>Stock</th><th></th></tr></thead>
+          <tbody id="tabla-prod"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+</main>
+
+<dialog class="modal modal--angosto" id="modal-prod" aria-labelledby="mprod-tit">
+  <button class="cerrar" data-cerrar aria-label="Cerrar">×</button>
+  <form id="form-prod" class="checkout">
+    <h2 id="mprod-tit">Producto</h2>
+    <label>Nombre<input name="nombre" required></label>
+    <label>Categoría
+      <select name="cat"><option value="tecnologia">Tecnología</option><option value="perfumes">Perfumes</option></select>
+    </label>
+    <div class="dos">
+      <label>Precio ($)<input name="precio" type="number" min="0" step="100" required></label>
+      <label>Precio anterior (opcional)<input name="antes" type="number" min="0" step="100"></label>
+    </div>
+    <label>Stock<input name="stock" type="number" min="0" step="1" required></label>
+    <label>Descripción<textarea name="desc" rows="3"></textarea></label>
+    <label>Foto (opcional)<input name="foto" type="file" accept="image/*"></label>
+    <div class="previa tarjeta__img" id="previa"></div>
+    <button class="btn btn--ancho" type="submit">Guardar</button>
+  </form>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<footer class="pie pie--admin">
+  <div class="kaizen">
+    <a href="https://kaizengestion.com" target="_blank" rel="noopener" class="kaizen__link">
+      <img src="assets/kaizen-logo.png" alt="" width="360" height="274">
+      <span>Página hecha por <strong>Kaizen Gestión</strong></span>
+    </a>
+  </div>
+</footer>
+
+<script src="js/datos.js"></script>
+<script src="js/ilustraciones.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>

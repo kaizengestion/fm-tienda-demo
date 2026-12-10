@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>FM · Tienda online (demo)</title>
+<meta name="description" content="Tienda online de FM: tecnología y perfumes importados. Demo hecha por Kaizen Gestión.">
+<link rel="icon" href="assets/fm-frasco.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<a class="saltar" href="#productos">Ir a los productos</a>
+
+<div class="franja">ENVÍOS A TODO EL PAÍS · 3 CUOTAS SIN INTERÉS</div>
+
+<header class="barra" id="top">
+  <div class="wrap barra__in">
+    <a class="logo" href="#top" aria-label="FM perfumes, inicio"><img src="assets/fm-wordmark.jpg" alt="FM.perfumes" width="875" height="231"></a>
+    <nav class="menu" aria-label="Principal">
+      <button class="menu__abrir" aria-expanded="false" aria-controls="menu-lista" aria-label="Abrir menú">
+        <svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+      <ul id="menu-lista" class="menu__lista">
+        <li><a href="#top" data-cat="todos">Inicio</a></li>
+        <li><a href="#productos" data-cat="tecnologia">Tecnología</a></li>
+        <li><a href="#productos" data-cat="perfumes">Perfumes</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+    <div class="acciones">
+      <button class="icono" id="btn-buscar" aria-label="Buscar"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button>
+      <button class="icono" id="btn-carrito" aria-label="Abrir carrito"><svg viewBox="0 0 24 24"><path d="M6 8h12l-1 12H7z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span class="burbuja" id="cant-carrito">0</span></button>
+    </div>
+  </div>
+  <div class="buscador" id="buscador" hidden>
+    <div class="wrap"><input type="search" id="buscar" placeholder="Buscar productos…" aria-label="Buscar productos"></div>
+  </div>
+</header>
+
+<main>
+  <section class="portada">
+    <div class="wrap portada__in">
+      <div>
+        <p class="portada__pre">Productos importados</p>
+        <h1>Tecnología y perfumes,<br><em>con estilo.</em></h1>
+        <p class="portada__txt">Auriculares, parlantes, relojes y accesorios, más una selección de perfumes. Pagás con Mercado Pago o transferencia y te lo mandamos a todo el país.</p>
+        <div class="portada__btns">
+          <a class="btn" href="#productos" data-cat="tecnologia">Ver tecnología</a>
+          <a class="btn btn--linea" href="#productos" data-cat="perfumes">Ver perfumes</a>
+        </div>
+      </div>
+      <img class="portada__frasco" src="assets/fm-frasco.jpg" alt="" width="320" height="250">
+    </div>
+  </section>
+
+  <section class="ventajas" aria-label="Ventajas">
+    <div class="wrap ventajas__in">
+      <div><strong>Envíos a todo el país</strong><span>Por correo o retiro en Rosario</span></div>
+      <div><strong>3 cuotas sin interés</strong><span>Con Mercado Pago</span></div>
+      <div><strong>Compra segura</strong><span>Productos con garantía</span></div>
+    </div>
+  </section>
+
+  <section class="catalogo" id="productos">
+    <div class="wrap">
+      <div class="catalogo__cab">
+        <h2 id="titulo-cat">Todos los productos</h2>
+        <div class="filtros" role="tablist" aria-label="Categorías">
+          <button class="filtro activo" data-cat="todos" role="tab" aria-selected="true">Todos</button>
+          <button class="filtro" data-cat="tecnologia" role="tab" aria-selected="false">Tecnología</button>
+          <button class="filtro" data-cat="perfumes" role="tab" aria-selected="false">Perfumes</button>
+        </div>
+      </div>
+      <p class="vacio" id="vacio" hidden>No encontramos productos con esa búsqueda.</p>
+      <div class="grilla" id="grilla"></div>
+      <p class="aviso-demo">Demo: las ilustraciones se reemplazan por las fotos reales de cada producto.</p>
+    </div>
+  </section>
+
+  <section class="contacto" id="contacto">
+    <div class="wrap contacto__in">
+      <div>
+        <h2>¿Tenés una consulta?</h2>
+        <p>Escribinos y te respondemos en el día. También podés retirar tu compra en Rosario coordinando por mensaje.</p>
+      </div>
+      <form class="form-contacto" id="form-contacto">
+        <label>Nombre<input name="nombre" required autocomplete="name"></label>
+        <label>Email<input name="email" type="email" required autocomplete="email"></label>
+        <label class="ancho">Mensaje<textarea name="mensaje" rows="3" required></textarea></label>
+        <button class="btn" type="submit">Enviar consulta</button>
+        <p class="ok" id="contacto-ok" hidden>¡Gracias! Te respondemos a la brevedad. (Demo: el mensaje no se envía.)</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="pie">
+  <div class="wrap pie__in">
+    <div class="pie__marca">
+      <img src="assets/fm-wordmark.jpg" alt="FM.perfumes" width="875" height="231">
+      <p>Tecnología y perfumes importados. Rosario, Santa Fe.</p>
+    </div>
+    <div><h3>Tienda</h3><ul><li><a href="#productos" data-cat="tecnologia">Tecnología</a></li><li><a href="#productos" data-cat="perfumes">Perfumes</a></li><li><a href="#contacto">Contacto</a></li></ul></div>
+    <div><h3>Ayuda</h3><ul><li>Envíos a todo el país</li><li>Mercado Pago y transferencia</li><li><a href="admin.html">Panel de la tienda (demo)</a></li></ul></div>
+  </div>
+  <div class="kaizen">
+    <a href="https://kaizengestion.com" target="_blank" rel="noopener" class="kaizen__link">
+      <img src="assets/kaizen-logo.png" alt="" width="360" height="274">
+      <span>Página hecha por <strong>Kaizen Gestión</strong></span>
+    </a>
+  </div>
+</footer>
+
+<!-- Detalle de producto -->
+<dialog class="modal" id="modal-producto" aria-labelledby="mp-nombre">
+  <button class="cerrar" data-cerrar aria-label="Cerrar">×</button>
+  <div class="detalle">
+    <div class="detalle__img tarjeta__img" id="mp-img"></div>
+    <div class="detalle__info">
+      <p class="detalle__cat" id="mp-cat"></p>
+      <h2 id="mp-nombre"></h2>
+      <p class="precio"><span id="mp-precio"></span> <s id="mp-antes"></s></p>
+      <p class="cuotas" id="mp-cuotas"></p>
+      <p id="mp-desc"></p>
+      <p class="stock" id="mp-stock"></p>
+      <div class="cantidad">
+        <button type="button" id="mp-menos" aria-label="Menos">−</button>
+        <input id="mp-cant" type="number" min="1" value="1" aria-label="Cantidad">
+        <button type="button" id="mp-mas" aria-label="Más">+</button>
+      </div>
+      <button class="btn btn--ancho" id="mp-agregar">Agregar al carrito</button>
+    </div>
+  </div>
+</dialog>
+
+<!-- Carrito -->
+<aside class="carrito" id="carrito" aria-label="Carrito" hidden>
+  <div class="carrito__cab"><h2>Tu carrito</h2><button class="cerrar" id="cerrar-carrito" aria-label="Cerrar carrito">×</button></div>
+  <div class="carrito__items" id="carrito-items"></div>
+  <div class="carrito__pie">
+    <p class="carrito__total">Total <strong id="carrito-total">$0,00</strong></p>
+    <button class="btn btn--ancho" id="ir-pagar">Finalizar compra</button>
+  </div>
+</aside>
+<div class="velo" id="velo" hidden></div>
+
+<!-- Checkout -->
+<dialog class="modal modal--angosto" id="modal-checkout" aria-labelledby="ck-titulo">
+  <button class="cerrar" data-cerrar aria-label="Cerrar">×</button>
+  <form id="form-checkout" class="checkout">
+    <h2 id="ck-titulo">Finalizar compra</h2>
+    <label>Nombre y apellido<input name="nombre" required autocomplete="name"></label>
+    <label>Email<input name="email" type="email" required autocomplete="email"></label>
+    <label>Teléfono<input name="tel" required autocomplete="tel"></label>
+    <fieldset><legend>Entrega</legend>
+      <label class="opcion"><input type="radio" name="entrega" value="envio" checked> Envío a domicilio</label>
+      <label class="opcion"><input type="radio" name="entrega" value="retiro"> Retiro en Rosario (sin cargo)</label>
+    </fieldset>
+    <label id="ck-dir">Dirección<input name="direccion" autocomplete="street-address"></label>
+    <fieldset><legend>Pago</legend>
+      <label class="opcion"><input type="radio" name="pago" value="mercadopago" checked> Mercado Pago (hasta 3 cuotas sin interés)</label>
+      <label class="opcion"><input type="radio" name="pago" value="transferencia"> Transferencia bancaria</label>
+    </fieldset>
+    <p class="carrito__total">Total <strong id="ck-total"></strong></p>
+    <button class="btn btn--ancho" type="submit">Confirmar pedido</button>
+    <p class="nota">Demo: no se cobra nada. El pedido aparece en el panel de la tienda.</p>
+  </form>
+  <div class="gracias" id="ck-gracias" hidden>
+    <h2>¡Gracias por tu compra!</h2>
+    <p>Tu pedido <strong id="ck-nro"></strong> quedó registrado. Te escribimos por mail para coordinar la entrega.</p>
+    <a class="btn btn--linea" href="admin.html">Ver el pedido en el panel (demo)</a>
+  </div>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/datos.js"></script>
+<script src="js/ilustraciones.js"></script>
+<script src="js/tienda.js"></script>
+</body>
+</html>

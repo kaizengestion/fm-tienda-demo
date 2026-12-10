@@ -1,0 +1,65 @@
+.admin { background: var(--suave); min-height: 100dvh; display: flex; flex-direction: column; }
+.admin main { flex: 1; }
+.admin__tit { color: #bdbdbd; font-size: 14px; letter-spacing: .08em; text-transform: uppercase; border-left: 1px solid #333; padding-left: 16px; }
+.admin__ver { margin-left: auto; text-decoration: none; font-weight: 600; font-size: 14px; }
+.admin__ver:hover { text-decoration: underline; }
+.admin__main { padding-top: 32px; padding-bottom: 56px; }
+.ingreso { max-width: 380px; margin: 40px auto; background: #fff; padding: 32px; border: 1px solid var(--linea); }
+.ingreso h1 { font-family: var(--serif); font-size: 32px; font-weight: 600; }
+.ingreso p { color: var(--gris); margin: 6px 0 18px; }
+.ingreso form { display: grid; gap: 14px; }
+.error { color: #b00020; font-weight: 600; font-size: 14px; }
+.demo-aviso { background: #fff8e1; border: 1px solid #f1dc9b; padding: 10px 14px; font-size: 14px; margin-bottom: 20px; }
+.link { text-decoration: underline; font-weight: 600; }
+.resumen { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 24px; }
+.dato { background: #fff; border: 1px solid var(--linea); padding: 14px 16px; }
+.dato span { display: block; font-size: 13px; color: var(--gris); }
+.dato strong { font-size: 24px; }
+.pestanas { display: flex; gap: 4px; border-bottom: 1px solid #d9d9d9; margin-bottom: 18px; }
+.pestana { padding: 10px 18px; font-weight: 700; font-size: 15px; border-bottom: 3px solid transparent; margin-bottom: -1px; color: var(--gris); }
+.pestana.activa { color: var(--negro); border-bottom-color: var(--negro); }
+.filtros--admin { margin-bottom: 16px; }
+.filtros--admin .filtro { background: #fff; }
+.filtros--admin .filtro.activo { background: var(--negro); }
+.pedidos { display: grid; gap: 12px; }
+.pedido { background: #fff; border: 1px solid var(--linea); padding: 16px 18px; display: grid; grid-template-columns: 1fr auto; gap: 8px 20px; }
+.pedido__cab { display: flex; gap: 12px; align-items: baseline; flex-wrap: wrap; }
+.pedido__nro { font-weight: 700; font-size: 17px; }
+.pedido__fecha { color: var(--gris); font-size: 14px; }
+.pedido__cliente { font-size: 14px; }
+.pedido__items { font-size: 14px; color: #333; }
+.pedido__der { text-align: right; display: grid; gap: 8px; justify-items: end; align-content: start; }
+.pedido__total { font-weight: 700; font-size: 18px; }
+.estado { font: inherit; font-size: 14px; padding: 6px 8px; border: 1px solid #cfcfcf; background: #fff; }
+.chip { display: inline-block; font-size: 12px; font-weight: 700; padding: 2px 8px; border-radius: 10px; text-transform: uppercase; letter-spacing: .04em; }
+.chip--nuevo { background: #e3f0ff; color: #0b4a8f; }
+.chip--preparando { background: #fff1d6; color: #8a5300; }
+.chip--enviado { background: #ece4ff; color: #4a2c8f; }
+.chip--entregado { background: #e1f4e6; color: #1d6b32; }
+.vacio-admin { background: #fff; border: 1px dashed #ccc; padding: 24px; text-align: center; color: var(--gris); }
+.barra-prod { display: flex; gap: 12px; margin-bottom: 14px; }
+.barra-prod input { max-width: 360px; }
+.tabla-cont { overflow-x: auto; background: #fff; border: 1px solid var(--linea); }
+.tabla { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 640px; }
+.tabla th { text-align: left; font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--gris); padding: 10px 12px; border-bottom: 1px solid var(--linea); }
+.tabla td { padding: 8px 12px; border-bottom: 1px solid var(--linea); vertical-align: middle; }
+.tabla tr:last-child td { border-bottom: 0; }
+.mini { width: 44px; aspect-ratio: 3 / 4; }
+.mini svg { width: 82%; }
+.tabla .acc { white-space: nowrap; text-align: right; }
+.tabla .acc button { padding: 6px 10px; font-weight: 600; font-size: 13px; border: 1px solid #d0d0d0; border-radius: 14px; margin-left: 4px; background: #fff; }
+.tabla .acc button:hover { border-color: var(--negro); }
+.stock-bajo { color: #b00020; font-weight: 700; }
+select { font: inherit; padding: 11px 12px; border: 1px solid #cfcfcf; border-radius: 2px; background: #fff; }
+.dos { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.previa { width: 120px; aspect-ratio: 3 / 4; }
+.previa svg { width: 80%; }
+.pie--admin { padding-top: 0; }
+@media (max-width: 760px) {
+  .resumen { grid-template-columns: 1fr 1fr; }
+  .pedido { grid-template-columns: 1fr; }
+  .pedido__der { justify-items: start; text-align: left; }
+  .admin__tit { display: none; }
+  .barra-prod { flex-direction: column; }
+  .dos { grid-template-columns: 1fr; }
+}
