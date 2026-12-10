@@ -118,7 +118,7 @@ input:focus, textarea:focus { outline: none; border-color: var(--negro); }
 
 /* pie */
 .pie { background: var(--negro); color: #cfcfcf; padding-top: 56px; }
-.pie__in { display: grid; grid-template-columns: 1.6fr 1fr 1fr; gap: 32px; padding-bottom: 40px; }
+.pie__in { display: grid; grid-template-columns: 2fr 1fr; gap: 32px; padding-bottom: 40px; }
 .pie__marca img { width: 220px; height: auto; }
 .pie__marca p { margin-top: 14px; max-width: 36ch; font-size: 15px; }
 .pie h3 { color: #fff; font-size: 14px; letter-spacing: .08em; text-transform: uppercase; margin-bottom: 12px; }
